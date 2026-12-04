@@ -1,0 +1,33 @@
+=== Page 1 ===
+Aria Bank - Card Transaction Dispute Procedure (Version 2.0)
+
+1. Who can raise a dispute
+Any holder of an Aria Bank debit or credit card can dispute a card transaction they do not recognise, did not authorise, were charged twice for, or for which goods or services were not received.
+
+2. Time limit
+A dispute must be raised within 30 days of the date of the statement on which the transaction first appears. Disputes raised after 30 days may not be eligible for a chargeback under card network rules.
+
+3. How to raise a dispute
+Disputes can be raised in the mobile app (Cards > Select transaction > Raise dispute), through internet banking, at any branch, or by calling the 24x7 helpline 1800-000-0000 (toll-free, fictional number for this demo). The customer receives a dispute reference number by SMS.
+
+=== Page 2 ===
+4. Blocking a card
+If a card is lost, stolen or used without permission, block it immediately in the app (Cards > Block card) or through the helpline. Blocking is free and takes effect instantly.
+
+5. Customer liability for unauthorised electronic transactions
+- Reported within 3 working days of receiving the transaction alert: zero liability for the customer.
+- Reported within 4 to 7 working days: the customer's liability is limited to the transaction value or INR 10,000, whichever is lower (INR 25,000 for credit cards with a limit above INR 5 lakh).
+- Reported after 7 working days: liability is decided as per the bank's board-approved policy.
+
+6. Provisional credit
+For eligible unauthorised transactions reported within 7 working days, the disputed amount is credited provisionally (shadow credit) within 10 working days of the report.
+
+=== Page 3 ===
+7. Investigation and resolution
+The bank investigates with the card network and the merchant's bank. Most disputes are resolved within 45 days; all disputes are resolved within 90 days of the complaint. If the dispute is decided in the customer's favour the provisional credit becomes final; otherwise it is reversed with 7 days' notice.
+
+8. Documents
+For "goods not received" or "duplicate charge" disputes, the customer should upload any order confirmation, cancellation e-mail or merchant correspondence in the app.
+
+9. Escalation
+If the customer is not satisfied with the resolution, they can escalate to the Principal Nodal Officer at grievance@ariabank.example, and after 30 days to the banking ombudsman.

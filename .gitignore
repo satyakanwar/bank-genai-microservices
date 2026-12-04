@@ -1,0 +1,26 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.db
+local.db
+.tiktoken_cache/
+
+# node
+node_modules/
+frontend/dist/
+
+# experiment raw outputs may contain model text; keep the summaries only
+eval/results/raw/
+
+# misc
+.DS_Store
+.idea/
+.vscode/

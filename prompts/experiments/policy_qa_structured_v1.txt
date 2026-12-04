@@ -1,0 +1,27 @@
+# name: policy_qa_structured
+# version: 1.0.0
+# description: E1 middle variant - structured task rules + JSON contract, used WITH system_prompt_v1, but WITHOUT few-shot examples
+---
+TASK
+Answer the customer's question using ONLY the numbered context blocks below. Each block starts with
+[S#] document: <file name> | page: <number>.
+
+RULES
+1. Use only facts that appear in the context. Do not add outside knowledge.
+2. Cite every document and page you used in "sources", copying the document name and page number exactly as shown in the block header.
+3. If the context does not answer the question, set "answer_found" to false, "answer" to "I could not find this information in the bank's documents.", "sources" to [] and "confidence" to 0.
+4. If the question has several parts and only some are answered, answer those parts and say clearly which part is not covered.
+5. "confidence" is your own estimate (0.0 to 1.0) of how completely and directly the context answers the question.
+6. Keep the answer under 150 words, in plain language.
+
+OUTPUT
+Return ONLY a JSON object, no markdown, with exactly these keys:
+{"answer": string, "sources": [{"document": string, "page": integer}], "confidence": number, "answer_found": boolean}
+
+CONTEXT
+{context}
+
+QUESTION
+{question}
+
+OUTPUT

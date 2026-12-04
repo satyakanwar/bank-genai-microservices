@@ -1,0 +1,8 @@
+# name: policy_qa_plain
+# version: 1.0.0
+# description: E1 baseline - plain prompt, no system prompt, no rules, no examples (experiment only, never used in production)
+---
+{context}
+
+Answer this question: {question}
+Reply as JSON with keys answer, sources (list of {"document", "page"}), confidence.

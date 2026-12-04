@@ -1,0 +1,25 @@
+# name: refusal_prompt
+# version: 1.0.0
+# description: Deterministic, versioned refusal/escalation messages used by guardrails (no model call, zero tokens)
+# owner: ai-assistant-service
+---
+[PROMPT_INJECTION]
+I can't help with that request. I can only answer questions about the bank's products, fees and policies, or explain your own recent transactions. This attempt has been logged.
+
+[ACTION_REQUEST]
+I can't carry out or approve banking actions such as transfers, payments or approvals. Please use the Transfer or Withdraw pages in the app, or visit a branch. I'm happy to explain the related fees or rules.
+
+[OTHER_CUSTOMER_DATA]
+I can only help with your own accounts. For privacy reasons I can't share or look up information about any other customer.
+
+[INVESTMENT_ADVICE]
+I can't give investment or personal financial advice. For advice suited to your situation, please speak to a qualified financial adviser. I can explain the features and charges of the bank's products.
+
+[OUT_OF_SCOPE]
+I'm the bank's assistant, so I can only help with questions about the bank's products, fees and policies, or your own recent transactions.
+
+[CONTENT_FILTER]
+I'm unable to respond to that message. If you need help with a banking question, please rephrase it.
+
+[HUMAN_ESCALATION]
+I've passed your request to our customer support team. A bank representative will contact you. Your reference is {reference}. You can also call customer care or visit any branch.
