@@ -15,10 +15,12 @@ def _i(name: str, default: str) -> int:
 
 
 def _default_prompts_dir() -> str:
-    here = Path(__file__).resolve()
-    for candidate in (here.parents[1] / "prompts", here.parents[3] / "prompts"):
-        if candidate.is_dir():
-            return str(candidate)
+    env = os.getenv("PROMPTS_DIR")
+    if env:
+        return env
+    for parent in Path(__file__).resolve().parents:
+        if (parent / "prompts").is_dir():
+            return str(parent / "prompts")
     return "/app/prompts"
 
 
@@ -64,7 +66,7 @@ class Settings:
 
     # Governance
     rate_limit_per_minute: int = field(default_factory=lambda: _i("AI_RATE_LIMIT_PER_MINUTE", "10"))
-    prompts_dir: str = field(default_factory=lambda: os.getenv("PROMPTS_DIR", _default_prompts_dir()))
+    prompts_dir: str = field(default_factory=_default_prompts_dir)
 
     # Other services
     account_service_url: str = field(default_factory=lambda: os.getenv("ACCOUNT_SERVICE_URL", "http://account-service:8000"))
